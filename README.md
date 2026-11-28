@@ -34,7 +34,7 @@ A live auction draft tracking tool for fantasy football leagues. Features a web-
 
 ### **League History** (GitHub Pages)
 - Published as a standalone page on GitHub Pages (`docs/league_history.html`), independent of the live apps
-- Champion banners, a 23-season finish grid (color = regular-season finish, gold = title), régime-vs-crown, player loyalty, title droughts, most-rostered players, and auction price history (2016–present)
+- Champion banners, a 23-season finish grid (color = regular-season finish, gold = title), régime-vs-crown, player loyalty, title droughts, most-rostered players, and auction price history (2011–2014, 2016–present)
 - Click any grid cell to open that team's full end-of-season roster and step through a manager's seasons
 - A self-contained client-side renderer (`docs/league-history.css` / `docs/league-history.js`) that derives every leaderboard from the static archives in `docs/data/`
 
@@ -250,7 +250,7 @@ under `docs/data/` (not `data/`) — see [League History Archive](#league-histor
 standings, and every team's end-of-season roster with draft prices. League
 members are stored by **first name only** (no last names, emails, or account
 handles). It lives under `docs/data/` — alongside `auction_prices.json` (the
-2016–present auction salaries, grouped by owner) — so the standalone League
+2011–2014 and 2016–present auction salaries, grouped by owner; 2015 is missing) — so the standalone League
 History page can serve both directly from GitHub Pages. This file is the source
 of truth — it is committed and edited in place.
 

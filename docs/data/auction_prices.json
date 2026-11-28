@@ -1,5 +1,3899 @@
 {
   "seasons": {
+    "2011": {
+      "owners": {
+        "Elisa": [
+          {
+            "player": "Adrian Peterson",
+            "price": 57,
+            "keeper": false,
+            "espn_id": 10452
+          },
+          {
+            "player": "Larry Fitzgerald",
+            "price": 38,
+            "keeper": false,
+            "espn_id": 5528
+          },
+          {
+            "player": "Tom Brady",
+            "price": 38,
+            "keeper": false,
+            "espn_id": 2330
+          },
+          {
+            "player": "Antonio Gates",
+            "price": 23,
+            "keeper": false,
+            "espn_id": 5362
+          },
+          {
+            "player": "Ahmad Bradshaw",
+            "price": 15,
+            "keeper": false,
+            "espn_id": 10693
+          },
+          {
+            "player": "Wes Welker",
+            "price": 13,
+            "keeper": false,
+            "espn_id": 5941
+          },
+          {
+            "player": "Joseph Addai",
+            "price": 5,
+            "keeper": false,
+            "espn_id": 9616
+          },
+          {
+            "player": "Plaxico Burress",
+            "price": 4,
+            "keeper": false,
+            "espn_id": 2139
+          },
+          {
+            "player": "Pierre Garcon",
+            "price": 3,
+            "keeper": false,
+            "espn_id": 11439
+          },
+          {
+            "player": "Matthew Stafford",
+            "price": 3,
+            "keeper": false,
+            "espn_id": 12483
+          },
+          {
+            "player": "Saints D/ST",
+            "price": 1,
+            "keeper": false,
+            "espn_id": -16018
+          }
+        ],
+        "Raman": [
+          {
+            "player": "Jamaal Charles",
+            "price": 54,
+            "keeper": false,
+            "espn_id": 11307
+          },
+          {
+            "player": "Michael Turner",
+            "price": 47,
+            "keeper": false,
+            "espn_id": 5679
+          },
+          {
+            "player": "Vincent Jackson",
+            "price": 27,
+            "keeper": false,
+            "espn_id": 8475
+          },
+          {
+            "player": "Jahvid Best",
+            "price": 20,
+            "keeper": false,
+            "espn_id": 13205
+          },
+          {
+            "player": "Anquan Boldin",
+            "price": 13,
+            "keeper": false,
+            "espn_id": 4512
+          },
+          {
+            "player": "Mark Ingram II",
+            "price": 7,
+            "keeper": false,
+            "espn_id": 13981
+          },
+          {
+            "player": "Joe Flacco",
+            "price": 5,
+            "keeper": false,
+            "espn_id": 11252
+          },
+          {
+            "player": "Sidney Rice",
+            "price": 6,
+            "keeper": false,
+            "espn_id": 10488
+          },
+          {
+            "player": "Tony Gonzalez",
+            "price": 3,
+            "keeper": false,
+            "espn_id": 1231
+          },
+          {
+            "player": "Josh Freeman",
+            "price": 3,
+            "keeper": false,
+            "espn_id": 12473
+          },
+          {
+            "player": "Patriots D/ST",
+            "price": 1,
+            "keeper": false,
+            "espn_id": -16017
+          },
+          {
+            "player": "Bears D/ST",
+            "price": 2,
+            "keeper": false,
+            "espn_id": -16003
+          },
+          {
+            "player": "Julio Jones",
+            "price": 3,
+            "keeper": false,
+            "espn_id": 13982
+          },
+          {
+            "player": "Ryan Grant",
+            "price": 4,
+            "keeper": false,
+            "espn_id": 9475
+          },
+          {
+            "player": "Mark Sanchez",
+            "price": 2,
+            "keeper": false,
+            "espn_id": 12482
+          },
+          {
+            "player": "Lance Kendricks",
+            "price": 1,
+            "keeper": false,
+            "espn_id": 14007
+          },
+          {
+            "player": "Michael Crabtree",
+            "price": 1,
+            "keeper": false,
+            "espn_id": 12563
+          }
+        ],
+        "Lance": [
+          {
+            "player": "Chris Johnson",
+            "price": 55,
+            "keeper": false,
+            "espn_id": 11258
+          },
+          {
+            "player": "Roddy White",
+            "price": 50,
+            "keeper": false,
+            "espn_id": 8442
+          },
+          {
+            "player": "Mike Williams",
+            "price": 14,
+            "keeper": false,
+            "espn_id": 13489
+          },
+          {
+            "player": "Shonn Greene",
+            "price": 16,
+            "keeper": false,
+            "espn_id": 12500
+          },
+          {
+            "player": "Philip Rivers",
+            "price": 30,
+            "keeper": false,
+            "espn_id": 5529
+          },
+          {
+            "player": "Vernon Davis",
+            "price": 11,
+            "keeper": false,
+            "espn_id": 9592
+          },
+          {
+            "player": "Colt McCoy",
+            "price": 3,
+            "keeper": false,
+            "espn_id": 13199
+          },
+          {
+            "player": "Tim Hightower",
+            "price": 3,
+            "keeper": false,
+            "espn_id": 11383
+          },
+          {
+            "player": "Jeremy Shockey",
+            "price": 1,
+            "keeper": false,
+            "espn_id": 3542
+          },
+          {
+            "player": "Steelers D/ST",
+            "price": 6,
+            "keeper": false,
+            "espn_id": -16023
+          },
+          {
+            "player": "Mario Manningham",
+            "price": 8,
+            "keeper": false,
+            "espn_id": 11329
+          },
+          {
+            "player": "Hines Ward",
+            "price": 1,
+            "keeper": false,
+            "espn_id": 1494
+          },
+          {
+            "player": "Mike Sims-Walker",
+            "price": 2,
+            "keeper": false,
+            "espn_id": 10523
+          }
+        ],
+        "Jackie": [
+          {
+            "player": "Rashard Mendenhall",
+            "price": 45,
+            "keeper": false,
+            "espn_id": 11257
+          },
+          {
+            "player": "Maurice Jones-Drew",
+            "price": 52,
+            "keeper": false,
+            "espn_id": 9646
+          },
+          {
+            "player": "Mike Wallace",
+            "price": 37,
+            "keeper": false,
+            "espn_id": 12601
+          },
+          {
+            "player": "Sam Bradford",
+            "price": 21,
+            "keeper": false,
+            "espn_id": 13197
+          },
+          {
+            "player": "Santonio Holmes",
+            "price": 12,
+            "keeper": false,
+            "espn_id": 9611
+          },
+          {
+            "player": "Ben Roethlisberger",
+            "price": 10,
+            "keeper": false,
+            "espn_id": 5536
+          },
+          {
+            "player": "Owen Daniels",
+            "price": 7,
+            "keeper": false,
+            "espn_id": 9684
+          },
+          {
+            "player": "Lance Moore",
+            "price": 2,
+            "keeper": false,
+            "espn_id": 9400
+          },
+          {
+            "player": "Packers D/ST",
+            "price": 5,
+            "keeper": false,
+            "espn_id": -16009
+          },
+          {
+            "player": "Beanie Wells",
+            "price": 7,
+            "keeper": false,
+            "espn_id": 12525
+          },
+          {
+            "player": "Josh Brown",
+            "price": 2,
+            "keeper": false,
+            "espn_id": 4680
+          }
+        ],
+        "Greg": [
+          {
+            "player": "LeSean McCoy",
+            "price": 58,
+            "keeper": false,
+            "espn_id": 12514
+          },
+          {
+            "player": "Dez Bryant",
+            "price": 18,
+            "keeper": false,
+            "espn_id": 13215
+          },
+          {
+            "player": "Felix Jones",
+            "price": 18,
+            "keeper": false,
+            "espn_id": 11256
+          },
+          {
+            "player": "Michael Vick",
+            "price": 36,
+            "keeper": false,
+            "espn_id": 2549
+          },
+          {
+            "player": "Dallas Clark",
+            "price": 15,
+            "keeper": false,
+            "espn_id": 4482
+          },
+          {
+            "player": "Brandon Marshall",
+            "price": 10,
+            "keeper": false,
+            "espn_id": 9705
+          },
+          {
+            "player": "Austin Collie",
+            "price": 7,
+            "keeper": false,
+            "espn_id": 12561
+          },
+          {
+            "player": "Percy Harvin",
+            "price": 3,
+            "keeper": false,
+            "espn_id": 12569
+          },
+          {
+            "player": "Ryan Mathews",
+            "price": 7,
+            "keeper": false,
+            "espn_id": 13204
+          },
+          {
+            "player": "Jets D/ST",
+            "price": 5,
+            "keeper": false,
+            "espn_id": -16020
+          },
+          {
+            "player": "Matt Schaub",
+            "price": 10,
+            "keeper": false,
+            "espn_id": 5615
+          },
+          {
+            "player": "Jonathan Stewart",
+            "price": 3,
+            "keeper": false,
+            "espn_id": 11247
+          },
+          {
+            "player": "Santana Moss",
+            "price": 3,
+            "keeper": false,
+            "espn_id": 2564
+          },
+          {
+            "player": "Kenny Britt",
+            "price": 3,
+            "keeper": false,
+            "espn_id": 12556
+          },
+          {
+            "player": "Neil Rackers",
+            "price": 2,
+            "keeper": false,
+            "espn_id": 2300
+          },
+          {
+            "player": "Marcedes Lewis",
+            "price": 1,
+            "keeper": false,
+            "espn_id": 9614
+          },
+          {
+            "player": "Mike Tolbert",
+            "price": 1,
+            "keeper": false,
+            "espn_id": 11658
+          }
+        ],
+        "Adam": [
+          {
+            "player": "Arian Foster",
+            "price": 56,
+            "keeper": false,
+            "espn_id": 12497
+          },
+          {
+            "player": "Andre Johnson",
+            "price": 52,
+            "keeper": false,
+            "espn_id": 4461
+          },
+          {
+            "player": "Dwayne Bowe",
+            "price": 31,
+            "keeper": false,
+            "espn_id": 10467
+          },
+          {
+            "player": "Drew Brees",
+            "price": 40,
+            "keeper": false,
+            "espn_id": 2580
+          },
+          {
+            "player": "Fred Jackson",
+            "price": 3,
+            "keeper": false,
+            "espn_id": 10195
+          },
+          {
+            "player": "Eagles D/ST",
+            "price": 4,
+            "keeper": false,
+            "espn_id": -16021
+          },
+          {
+            "player": "BenJarvus Green-Ellis",
+            "price": 4,
+            "keeper": false,
+            "espn_id": 11754
+          },
+          {
+            "player": "Chad Ochocinco",
+            "price": 2,
+            "keeper": false,
+            "espn_id": 2584
+          },
+          {
+            "player": "Kevin Kolb",
+            "price": 2,
+            "keeper": false,
+            "espn_id": 10480
+          },
+          {
+            "player": "Roy Williams",
+            "price": 2,
+            "keeper": false,
+            "espn_id": 5532
+          },
+          {
+            "player": "Daniel Thomas",
+            "price": 2,
+            "keeper": false,
+            "espn_id": 14056
+          },
+          {
+            "player": "Pierre Thomas",
+            "price": 1,
+            "keeper": false,
+            "espn_id": 10713
+          },
+          {
+            "player": "Zach Miller",
+            "price": 1,
+            "keeper": false,
+            "espn_id": 10482
+          }
+        ],
+        "Rob": [
+          {
+            "player": "Greg Jennings",
+            "price": 43,
+            "keeper": false,
+            "espn_id": 9638
+          },
+          {
+            "player": "Hakeem Nicks",
+            "price": 39,
+            "keeper": false,
+            "espn_id": 12586
+          },
+          {
+            "player": "Steven Jackson",
+            "price": 43,
+            "keeper": false,
+            "espn_id": 5549
+          },
+          {
+            "player": "Reggie Wayne",
+            "price": 30,
+            "keeper": false,
+            "espn_id": 2578
+          },
+          {
+            "player": "Jason Witten",
+            "price": 15,
+            "keeper": false,
+            "espn_id": 4527
+          },
+          {
+            "player": "DeAngelo Williams",
+            "price": 15,
+            "keeper": false,
+            "espn_id": 9613
+          },
+          {
+            "player": "Matt Ryan",
+            "price": 11,
+            "keeper": false,
+            "espn_id": 11237
+          },
+          {
+            "player": "Kellen Winslow",
+            "price": 2,
+            "keeper": false,
+            "espn_id": 5531
+          },
+          {
+            "player": "Mike Thomas",
+            "price": 1,
+            "keeper": false,
+            "espn_id": 12598
+          },
+          {
+            "player": "Stephen Gostkowski",
+            "price": 1,
+            "keeper": false,
+            "espn_id": 9704
+          }
+        ],
+        "Jodi": [
+          {
+            "player": "Darren McFadden",
+            "price": 39,
+            "keeper": false,
+            "espn_id": 11238
+          },
+          {
+            "player": "Aaron Rodgers",
+            "price": 58,
+            "keeper": false,
+            "espn_id": 8439
+          },
+          {
+            "player": "Miles Austin",
+            "price": 36,
+            "keeper": false,
+            "espn_id": 10147
+          },
+          {
+            "player": "DeSean Jackson",
+            "price": 34,
+            "keeper": false,
+            "espn_id": 11283
+          },
+          {
+            "player": "LeGarrette Blount",
+            "price": 14,
+            "keeper": false,
+            "espn_id": 13213
+          },
+          {
+            "player": "Greg Olsen",
+            "price": 3,
+            "keeper": false,
+            "espn_id": 10475
+          },
+          {
+            "player": "Knowshon Moreno",
+            "price": 15,
+            "keeper": false,
+            "espn_id": 12516
+          },
+          {
+            "player": "Lions D/ST",
+            "price": 1,
+            "keeper": false,
+            "espn_id": -16008
+          }
+        ],
+        "Jason": [
+          {
+            "player": "Matt Forte",
+            "price": 45,
+            "keeper": false,
+            "espn_id": 11278
+          },
+          {
+            "player": "Peyton Hillis",
+            "price": 42,
+            "keeper": false,
+            "espn_id": 11461
+          },
+          {
+            "player": "Cedric Benson",
+            "price": 11,
+            "keeper": false,
+            "espn_id": 8419
+          },
+          {
+            "player": "Brandon Lloyd",
+            "price": 13,
+            "keeper": false,
+            "espn_id": 4582
+          },
+          {
+            "player": "Jeremy Maclin",
+            "price": 17,
+            "keeper": false,
+            "espn_id": 12579
+          },
+          {
+            "player": "Jermichael Finley",
+            "price": 19,
+            "keeper": false,
+            "espn_id": 11325
+          },
+          {
+            "player": "Tony Romo",
+            "price": 23,
+            "keeper": false,
+            "espn_id": 5209
+          },
+          {
+            "player": "Marques Colston",
+            "price": 12,
+            "keeper": false,
+            "espn_id": 9838
+          },
+          {
+            "player": "Reggie Bush",
+            "price": 8,
+            "keeper": false,
+            "espn_id": 9588
+          },
+          {
+            "player": "Eli Manning",
+            "price": 8,
+            "keeper": false,
+            "espn_id": 5526
+          },
+          {
+            "player": "Nate Kaeding",
+            "price": 2,
+            "keeper": false,
+            "espn_id": 5590
+          }
+        ],
+        "Steve": [
+          {
+            "player": "Ray Rice",
+            "price": 55,
+            "keeper": false,
+            "espn_id": 11289
+          },
+          {
+            "player": "Calvin Johnson",
+            "price": 48,
+            "keeper": false,
+            "espn_id": 10447
+          },
+          {
+            "player": "Frank Gore",
+            "price": 42,
+            "keeper": false,
+            "espn_id": 8479
+          },
+          {
+            "player": "Peyton Manning",
+            "price": 30,
+            "keeper": false,
+            "espn_id": 1428
+          },
+          {
+            "player": "Marshawn Lynch",
+            "price": 5,
+            "keeper": false,
+            "espn_id": 10456
+          },
+          {
+            "player": "Steve Johnson",
+            "price": 6,
+            "keeper": false,
+            "espn_id": 11458
+          },
+          {
+            "player": "Steve Smith Sr.",
+            "price": 2,
+            "keeper": false,
+            "espn_id": 2622
+          },
+          {
+            "player": "Dustin Keller",
+            "price": 1,
+            "keeper": false,
+            "espn_id": 11264
+          },
+          {
+            "player": "Ravens D/ST",
+            "price": 5,
+            "keeper": false,
+            "espn_id": -16033
+          },
+          {
+            "player": "Matt Cassel",
+            "price": 2,
+            "keeper": false,
+            "espn_id": 8644
+          },
+          {
+            "player": "Sebastian Janikowski",
+            "price": 2,
+            "keeper": false,
+            "espn_id": 2148
+          },
+          {
+            "player": "Jerome Simpson",
+            "price": 2,
+            "keeper": false,
+            "espn_id": 11280
+          }
+        ]
+      }
+    },
+    "2012": {
+      "owners": {
+        "Adam": [
+          {
+            "player": "Greg Jennings",
+            "price": 32,
+            "keeper": false,
+            "espn_id": 9638
+          },
+          {
+            "player": "49ers D/ST",
+            "price": 6,
+            "keeper": false,
+            "espn_id": -16025
+          },
+          {
+            "player": "Frank Gore",
+            "price": 13,
+            "keeper": false,
+            "espn_id": 8479
+          },
+          {
+            "player": "Larry Fitzgerald",
+            "price": 29,
+            "keeper": false,
+            "espn_id": 5528
+          },
+          {
+            "player": "Reggie Bush",
+            "price": 18,
+            "keeper": false,
+            "espn_id": 9588
+          },
+          {
+            "player": "Eli Manning",
+            "price": 16,
+            "keeper": false,
+            "espn_id": 5526
+          },
+          {
+            "player": "Jay Cutler",
+            "price": 5,
+            "keeper": false,
+            "espn_id": 9597
+          },
+          {
+            "player": "Tony Romo",
+            "price": 4,
+            "keeper": false,
+            "espn_id": 5209
+          },
+          {
+            "player": "Steve Johnson",
+            "price": 10,
+            "keeper": false,
+            "espn_id": 11458
+          },
+          {
+            "player": "Shonn Greene",
+            "price": 13,
+            "keeper": false,
+            "espn_id": 12500
+          },
+          {
+            "player": "Roy Helu",
+            "price": 7,
+            "keeper": false,
+            "espn_id": 14192
+          },
+          {
+            "player": "Jermichael Finley",
+            "price": 11,
+            "keeper": false,
+            "espn_id": 11325
+          },
+          {
+            "player": "Donald Brown",
+            "price": 7,
+            "keeper": false,
+            "espn_id": 12489
+          },
+          {
+            "player": "Jermaine Gresham",
+            "price": 1,
+            "keeper": false,
+            "espn_id": 13228
+          },
+          {
+            "player": "Lions D/ST",
+            "price": 1,
+            "keeper": false,
+            "espn_id": -16008
+          },
+          {
+            "player": "Malcom Floyd",
+            "price": 4,
+            "keeper": false,
+            "espn_id": 6016
+          },
+          {
+            "player": "Rashard Mendenhall",
+            "price": 1,
+            "keeper": false,
+            "espn_id": 11257
+          }
+        ],
+        "Jodi": [
+          {
+            "player": "LeSean McCoy",
+            "price": 51,
+            "keeper": false,
+            "espn_id": 12514
+          },
+          {
+            "player": "BenJarvus Green-Ellis",
+            "price": 11,
+            "keeper": false,
+            "espn_id": 11754
+          },
+          {
+            "player": "Dwayne Bowe",
+            "price": 19,
+            "keeper": false,
+            "espn_id": 10467
+          },
+          {
+            "player": "Jason Hanson",
+            "price": 1,
+            "keeper": false,
+            "espn_id": 286
+          },
+          {
+            "player": "Ravens D/ST",
+            "price": 5,
+            "keeper": false,
+            "espn_id": -16033
+          },
+          {
+            "player": "Percy Harvin",
+            "price": 20,
+            "keeper": false,
+            "espn_id": 12569
+          },
+          {
+            "player": "Doug Martin",
+            "price": 28,
+            "keeper": false,
+            "espn_id": 14885
+          },
+          {
+            "player": "Willis McGahee",
+            "price": 14,
+            "keeper": false,
+            "espn_id": 4481
+          },
+          {
+            "player": "Eric Decker",
+            "price": 11,
+            "keeper": false,
+            "espn_id": 13271
+          },
+          {
+            "player": "Nate Washington",
+            "price": 2,
+            "keeper": false,
+            "espn_id": 9307
+          },
+          {
+            "player": "Stevan Ridley",
+            "price": 8,
+            "keeper": false,
+            "espn_id": 14028
+          },
+          {
+            "player": "David Wilson",
+            "price": 3,
+            "keeper": false,
+            "espn_id": 14887
+          },
+          {
+            "player": "Justin Blackmon",
+            "price": 8,
+            "keeper": false,
+            "espn_id": 14907
+          },
+          {
+            "player": "Greg Olsen",
+            "price": 1,
+            "keeper": false,
+            "espn_id": 10475
+          },
+          {
+            "player": "Michael Vick",
+            "price": 11,
+            "keeper": false,
+            "espn_id": 2549
+          },
+          {
+            "player": "Russell Wilson",
+            "price": 3,
+            "keeper": false,
+            "espn_id": 14881
+          },
+          {
+            "player": "Rashad Jennings",
+            "price": 4,
+            "keeper": false,
+            "espn_id": 12503
+          }
+        ],
+        "Raman": [
+          {
+            "player": "Trent Richardson",
+            "price": 20,
+            "keeper": false,
+            "espn_id": 14884
+          },
+          {
+            "player": "Jamaal Charles",
+            "price": 34,
+            "keeper": false,
+            "espn_id": 11307
+          },
+          {
+            "player": "Sebastian Janikowski",
+            "price": 1,
+            "keeper": false,
+            "espn_id": 2148
+          },
+          {
+            "player": "Chris Johnson",
+            "price": 41,
+            "keeper": false,
+            "espn_id": 11258
+          },
+          {
+            "player": "Peyton Manning",
+            "price": 16,
+            "keeper": false,
+            "espn_id": 1428
+          },
+          {
+            "player": "Robert Griffin",
+            "price": 11,
+            "keeper": false,
+            "espn_id": 14875
+          },
+          {
+            "player": "Packers D/ST",
+            "price": 2,
+            "keeper": false,
+            "espn_id": -16009
+          },
+          {
+            "player": "Demaryius Thomas",
+            "price": 14,
+            "keeper": false,
+            "espn_id": 13216
+          },
+          {
+            "player": "Matt Schaub",
+            "price": 6,
+            "keeper": false,
+            "espn_id": 5615
+          },
+          {
+            "player": "Dez Bryant",
+            "price": 10,
+            "keeper": false,
+            "espn_id": 13215
+          },
+          {
+            "player": "Torrey Smith",
+            "price": 5,
+            "keeper": false,
+            "espn_id": 14032
+          },
+          {
+            "player": "Jeremy Maclin",
+            "price": 8,
+            "keeper": false,
+            "espn_id": 12579
+          },
+          {
+            "player": "Brandon Pettigrew",
+            "price": 5,
+            "keeper": false,
+            "espn_id": 12549
+          },
+          {
+            "player": "Miles Austin",
+            "price": 7,
+            "keeper": false,
+            "espn_id": 10147
+          },
+          {
+            "player": "Giants D/ST",
+            "price": 1,
+            "keeper": false,
+            "espn_id": -16019
+          },
+          {
+            "player": "Peyton Hillis",
+            "price": 7,
+            "keeper": false,
+            "espn_id": 11461
+          },
+          {
+            "player": "Fred Davis",
+            "price": 12,
+            "keeper": false,
+            "espn_id": 11282
+          }
+        ],
+        "Greg": [
+          {
+            "player": "Hakeem Nicks",
+            "price": 23,
+            "keeper": false,
+            "espn_id": 12586
+          },
+          {
+            "player": "Drew Brees",
+            "price": 41,
+            "keeper": false,
+            "espn_id": 2580
+          },
+          {
+            "player": "Jimmy Graham",
+            "price": 27,
+            "keeper": false,
+            "espn_id": 13232
+          },
+          {
+            "player": "A.J. Green",
+            "price": 21,
+            "keeper": false,
+            "espn_id": 13983
+          },
+          {
+            "player": "Ryan Mathews",
+            "price": 26,
+            "keeper": false,
+            "espn_id": 13204
+          },
+          {
+            "player": "Antonio Brown",
+            "price": 10,
+            "keeper": false,
+            "espn_id": 13934
+          },
+          {
+            "player": "DeAngelo Williams",
+            "price": 6,
+            "keeper": false,
+            "espn_id": 9613
+          },
+          {
+            "player": "Cedric Benson",
+            "price": 6,
+            "keeper": false,
+            "espn_id": 8419
+          },
+          {
+            "player": "Toby Gerhart",
+            "price": 2,
+            "keeper": false,
+            "espn_id": 13211
+          },
+          {
+            "player": "Anquan Boldin",
+            "price": 5,
+            "keeper": false,
+            "espn_id": 4512
+          },
+          {
+            "player": "Mark Ingram II",
+            "price": 5,
+            "keeper": false,
+            "espn_id": 13981
+          },
+          {
+            "player": "Denarius Moore",
+            "price": 3,
+            "keeper": false,
+            "espn_id": 14153
+          },
+          {
+            "player": "Ryan Williams",
+            "price": 1,
+            "keeper": false,
+            "espn_id": 14051
+          },
+          {
+            "player": "Jacob Tamme",
+            "price": 1,
+            "keeper": false,
+            "espn_id": 11373
+          },
+          {
+            "player": "Carson Palmer",
+            "price": 3,
+            "keeper": false,
+            "espn_id": 4459
+          },
+          {
+            "player": "Jets D/ST",
+            "price": 3,
+            "keeper": false,
+            "espn_id": -16020
+          },
+          {
+            "player": "Alex Henery",
+            "price": 1,
+            "keeper": false,
+            "espn_id": 14123
+          }
+        ],
+        "Elisa": [
+          {
+            "player": "Arian Foster",
+            "price": 56,
+            "keeper": false,
+            "espn_id": 12497
+          },
+          {
+            "player": "Aaron Rodgers",
+            "price": 50,
+            "keeper": false,
+            "espn_id": 8439
+          },
+          {
+            "player": "Owen Daniels",
+            "price": 4,
+            "keeper": false,
+            "espn_id": 9684
+          },
+          {
+            "player": "Rob Gronkowski",
+            "price": 30,
+            "keeper": false,
+            "espn_id": 13229
+          },
+          {
+            "player": "Marques Colston",
+            "price": 16,
+            "keeper": false,
+            "espn_id": 9838
+          },
+          {
+            "player": "Ben Tate",
+            "price": 3,
+            "keeper": false,
+            "espn_id": 13210
+          },
+          {
+            "player": "DeSean Jackson",
+            "price": 4,
+            "keeper": false,
+            "espn_id": 11283
+          },
+          {
+            "player": "C.J. Spiller",
+            "price": 5,
+            "keeper": false,
+            "espn_id": 13203
+          },
+          {
+            "player": "Santonio Holmes",
+            "price": 3,
+            "keeper": false,
+            "espn_id": 9611
+          },
+          {
+            "player": "Pierre Garcon",
+            "price": 4,
+            "keeper": false,
+            "espn_id": 11439
+          },
+          {
+            "player": "Pierre Thomas",
+            "price": 5,
+            "keeper": false,
+            "espn_id": 10713
+          },
+          {
+            "player": "Andrew Luck",
+            "price": 4,
+            "keeper": false,
+            "espn_id": 14874
+          },
+          {
+            "player": "Lance Moore",
+            "price": 3,
+            "keeper": false,
+            "espn_id": 9400
+          },
+          {
+            "player": "Isaac Redman",
+            "price": 3,
+            "keeper": false,
+            "espn_id": 12898
+          },
+          {
+            "player": "Kendall Hunter",
+            "price": 1,
+            "keeper": false,
+            "espn_id": 14159
+          },
+          {
+            "player": "Falcons D/ST",
+            "price": 1,
+            "keeper": false,
+            "espn_id": -16001
+          },
+          {
+            "player": "Garrett Hartley",
+            "price": 3,
+            "keeper": false,
+            "espn_id": 11543
+          }
+        ],
+        "Lance": [
+          {
+            "player": "Matt Forte",
+            "price": 45,
+            "keeper": false,
+            "espn_id": 11278
+          },
+          {
+            "player": "Mason Crosby",
+            "price": 2,
+            "keeper": false,
+            "espn_id": 10636
+          },
+          {
+            "player": "Fred Jackson",
+            "price": 30,
+            "keeper": false,
+            "espn_id": 10195
+          },
+          {
+            "player": "Roddy White",
+            "price": 35,
+            "keeper": false,
+            "espn_id": 8442
+          },
+          {
+            "player": "Michael Turner",
+            "price": 26,
+            "keeper": false,
+            "espn_id": 5679
+          },
+          {
+            "player": "Mike Wallace",
+            "price": 18,
+            "keeper": false,
+            "espn_id": 12601
+          },
+          {
+            "player": "Jonathan Stewart",
+            "price": 4,
+            "keeper": false,
+            "espn_id": 11247
+          },
+          {
+            "player": "Mike Goodson",
+            "price": 1,
+            "keeper": false,
+            "espn_id": 12499
+          },
+          {
+            "player": "Ben Roethlisberger",
+            "price": 4,
+            "keeper": false,
+            "espn_id": 5536
+          },
+          {
+            "player": "Matt Ryan",
+            "price": 8,
+            "keeper": false,
+            "espn_id": 11237
+          },
+          {
+            "player": "Steelers D/ST",
+            "price": 2,
+            "keeper": false,
+            "espn_id": -16023
+          },
+          {
+            "player": "Aaron Hernandez",
+            "price": 7,
+            "keeper": false,
+            "espn_id": 13230
+          },
+          {
+            "player": "Jason Witten",
+            "price": 6,
+            "keeper": false,
+            "espn_id": 4527
+          },
+          {
+            "player": "Kenny Britt",
+            "price": 3,
+            "keeper": false,
+            "espn_id": 12556
+          },
+          {
+            "player": "Nate Burleson",
+            "price": 1,
+            "keeper": false,
+            "espn_id": 4529
+          },
+          {
+            "player": "Josh Freeman",
+            "price": 5,
+            "keeper": false,
+            "espn_id": 12473
+          },
+          {
+            "player": "Darrius Heyward-Bey",
+            "price": 1,
+            "keeper": false,
+            "espn_id": 12570
+          }
+        ],
+        "Steve": [
+          {
+            "player": "DeMarco Murray",
+            "price": 31,
+            "keeper": false,
+            "espn_id": 14005
+          },
+          {
+            "player": "Matthew Stafford",
+            "price": 35,
+            "keeper": false,
+            "espn_id": 12483
+          },
+          {
+            "player": "David Akers",
+            "price": 2,
+            "keeper": false,
+            "espn_id": 1716
+          },
+          {
+            "player": "Steven Jackson",
+            "price": 26,
+            "keeper": false,
+            "espn_id": 5549
+          },
+          {
+            "player": "Marshawn Lynch",
+            "price": 28,
+            "keeper": false,
+            "espn_id": 10456
+          },
+          {
+            "player": "Victor Cruz",
+            "price": 21,
+            "keeper": false,
+            "espn_id": 13553
+          },
+          {
+            "player": "Julio Jones",
+            "price": 26,
+            "keeper": false,
+            "espn_id": 13982
+          },
+          {
+            "player": "Antonio Gates",
+            "price": 12,
+            "keeper": false,
+            "espn_id": 5362
+          },
+          {
+            "player": "Texans D/ST",
+            "price": 4,
+            "keeper": false,
+            "espn_id": -16034
+          },
+          {
+            "player": "Andy Dalton",
+            "price": 1,
+            "keeper": false,
+            "espn_id": 14012
+          },
+          {
+            "player": "Titus Young",
+            "price": 2,
+            "keeper": false,
+            "espn_id": 14034
+          },
+          {
+            "player": "Mike Williams",
+            "price": 4,
+            "keeper": false,
+            "espn_id": 13489
+          },
+          {
+            "player": "Felix Jones",
+            "price": 2,
+            "keeper": false,
+            "espn_id": 11256
+          },
+          {
+            "player": "Bernard Scott",
+            "price": 1,
+            "keeper": false,
+            "espn_id": 12724
+          },
+          {
+            "player": "Jacquizz Rodgers",
+            "price": 1,
+            "keeper": false,
+            "espn_id": 14193
+          },
+          {
+            "player": "Matt Cassel",
+            "price": 1,
+            "keeper": false,
+            "espn_id": 8644
+          },
+          {
+            "player": "Cowboys D/ST",
+            "price": 3,
+            "keeper": false,
+            "espn_id": -16006
+          }
+        ],
+        "Jackie": [
+          {
+            "player": "Ray Rice",
+            "price": 55,
+            "keeper": false,
+            "espn_id": 11289
+          },
+          {
+            "player": "Adrian Peterson",
+            "price": 28,
+            "keeper": false,
+            "espn_id": 10452
+          },
+          {
+            "player": "Maurice Jones-Drew",
+            "price": 30,
+            "keeper": false,
+            "espn_id": 9646
+          },
+          {
+            "player": "Cam Newton",
+            "price": 33,
+            "keeper": false,
+            "espn_id": 13994
+          },
+          {
+            "player": "Vincent Jackson",
+            "price": 13,
+            "keeper": false,
+            "espn_id": 8475
+          },
+          {
+            "player": "Brandon Lloyd",
+            "price": 17,
+            "keeper": false,
+            "espn_id": 4582
+          },
+          {
+            "player": "Reggie Wayne",
+            "price": 8,
+            "keeper": false,
+            "espn_id": 2578
+          },
+          {
+            "player": "Greg Zuerlein",
+            "price": 1,
+            "keeper": false,
+            "espn_id": 14993
+          },
+          {
+            "player": "Eagles D/ST",
+            "price": 2,
+            "keeper": false,
+            "espn_id": -16021
+          },
+          {
+            "player": "Jared Cook",
+            "price": 3,
+            "keeper": false,
+            "espn_id": 12537
+          },
+          {
+            "player": "Sidney Rice",
+            "price": 1,
+            "keeper": false,
+            "espn_id": 10488
+          },
+          {
+            "player": "Sam Bradford",
+            "price": 1,
+            "keeper": false,
+            "espn_id": 13197
+          },
+          {
+            "player": "Martellus Bennett",
+            "price": 1,
+            "keeper": false,
+            "espn_id": 11295
+          },
+          {
+            "player": "Bryce Brown",
+            "price": 1,
+            "keeper": false,
+            "espn_id": 15092
+          },
+          {
+            "player": "Taiwan Jones",
+            "price": 1,
+            "keeper": false,
+            "espn_id": 14167
+          },
+          {
+            "player": "Montario Hardesty",
+            "price": 1,
+            "keeper": false,
+            "espn_id": 13208
+          },
+          {
+            "player": "Bills D/ST",
+            "price": 1,
+            "keeper": false,
+            "espn_id": -16002
+          }
+        ],
+        "Jason": [
+          {
+            "player": "Darren McFadden",
+            "price": 35,
+            "keeper": false,
+            "espn_id": 11238
+          },
+          {
+            "player": "Calvin Johnson",
+            "price": 42,
+            "keeper": false,
+            "espn_id": 10447
+          },
+          {
+            "player": "Tom Brady",
+            "price": 41,
+            "keeper": false,
+            "espn_id": 2330
+          },
+          {
+            "player": "Steve Smith Sr.",
+            "price": 15,
+            "keeper": false,
+            "espn_id": 2622
+          },
+          {
+            "player": "Vernon Davis",
+            "price": 12,
+            "keeper": false,
+            "espn_id": 9592
+          },
+          {
+            "player": "Jordy Nelson",
+            "price": 24,
+            "keeper": false,
+            "espn_id": 11270
+          },
+          {
+            "player": "Beanie Wells",
+            "price": 7,
+            "keeper": false,
+            "espn_id": 12525
+          },
+          {
+            "player": "Michael Bush",
+            "price": 4,
+            "keeper": false,
+            "espn_id": 10544
+          },
+          {
+            "player": "Ronnie Hillman",
+            "price": 4,
+            "keeper": false,
+            "espn_id": 14895
+          },
+          {
+            "player": "LeGarrette Blount",
+            "price": 2,
+            "keeper": false,
+            "espn_id": 13213
+          },
+          {
+            "player": "Seahawks D/ST",
+            "price": 2,
+            "keeper": false,
+            "espn_id": -16026
+          },
+          {
+            "player": "Austin Collie",
+            "price": 2,
+            "keeper": false,
+            "espn_id": 12561
+          },
+          {
+            "player": "Dan Bailey",
+            "price": 1,
+            "keeper": false,
+            "espn_id": 14322
+          },
+          {
+            "player": "Randy Moss",
+            "price": 1,
+            "keeper": false,
+            "espn_id": 1433
+          },
+          {
+            "player": "Tim Hightower",
+            "price": 1,
+            "keeper": false,
+            "espn_id": 11383
+          },
+          {
+            "player": "Mario Manningham",
+            "price": 1,
+            "keeper": false,
+            "espn_id": 11329
+          },
+          {
+            "player": "Shane Vereen",
+            "price": 1,
+            "keeper": false,
+            "espn_id": 14017
+          }
+        ],
+        "Rob": [
+          {
+            "player": "Andre Johnson",
+            "price": 36,
+            "keeper": false,
+            "espn_id": 4461
+          },
+          {
+            "player": "Wes Welker",
+            "price": 40,
+            "keeper": false,
+            "espn_id": 5941
+          },
+          {
+            "player": "Stephen Gostkowski",
+            "price": 2,
+            "keeper": false,
+            "espn_id": 9704
+          },
+          {
+            "player": "Ahmad Bradshaw",
+            "price": 24,
+            "keeper": false,
+            "espn_id": 10693
+          },
+          {
+            "player": "Brandon Marshall",
+            "price": 23,
+            "keeper": false,
+            "espn_id": 9705
+          },
+          {
+            "player": "Darren Sproles",
+            "price": 29,
+            "keeper": false,
+            "espn_id": 8544
+          },
+          {
+            "player": "Bears D/ST",
+            "price": 4,
+            "keeper": false,
+            "espn_id": -16003
+          },
+          {
+            "player": "Philip Rivers",
+            "price": 10,
+            "keeper": false,
+            "espn_id": 5529
+          },
+          {
+            "player": "Kevin Smith",
+            "price": 6,
+            "keeper": false,
+            "espn_id": 11298
+          },
+          {
+            "player": "Robert Meachem",
+            "price": 8,
+            "keeper": false,
+            "espn_id": 10471
+          },
+          {
+            "player": "Tony Gonzalez",
+            "price": 7,
+            "keeper": false,
+            "espn_id": 1231
+          },
+          {
+            "player": "Joe Flacco",
+            "price": 1,
+            "keeper": false,
+            "espn_id": 11252
+          },
+          {
+            "player": "Dustin Keller",
+            "price": 1,
+            "keeper": false,
+            "espn_id": 11264
+          },
+          {
+            "player": "Danny Amendola",
+            "price": 3,
+            "keeper": false,
+            "espn_id": 11674
+          },
+          {
+            "player": "Michael Crabtree",
+            "price": 3,
+            "keeper": false,
+            "espn_id": 12563
+          },
+          {
+            "player": "James Starks",
+            "price": 2,
+            "keeper": false,
+            "espn_id": 13214
+          },
+          {
+            "player": "Alex Smith",
+            "price": 1,
+            "keeper": false,
+            "espn_id": 8416
+          }
+        ]
+      }
+    },
+    "2013": {
+      "owners": {
+        "Adam": [
+          {
+            "player": "Frank Gore",
+            "price": 14,
+            "keeper": true,
+            "espn_id": 8479
+          },
+          {
+            "player": "Larry Fitzgerald",
+            "price": 32,
+            "keeper": true,
+            "espn_id": 5528
+          },
+          {
+            "player": "Tony Romo",
+            "price": 5,
+            "keeper": true,
+            "espn_id": 5209
+          },
+          {
+            "player": "Matt Forte",
+            "price": 44,
+            "keeper": false,
+            "espn_id": 11278
+          },
+          {
+            "player": "Darren McFadden",
+            "price": 32,
+            "keeper": false,
+            "espn_id": 11238
+          },
+          {
+            "player": "Mike Wallace",
+            "price": 11,
+            "keeper": false,
+            "espn_id": 12601
+          },
+          {
+            "player": "Antonio Brown",
+            "price": 12,
+            "keeper": false,
+            "espn_id": 13934
+          },
+          {
+            "player": "Le'Veon Bell",
+            "price": 31,
+            "keeper": false,
+            "espn_id": 15825
+          },
+          {
+            "player": "Bears D/ST",
+            "price": 8,
+            "keeper": false,
+            "espn_id": -16003
+          },
+          {
+            "player": "Kai Forbath",
+            "price": 1,
+            "keeper": false,
+            "espn_id": 14816
+          },
+          {
+            "player": "Jared Cook",
+            "price": 3,
+            "keeper": false,
+            "espn_id": 12537
+          },
+          {
+            "player": "Matt Schaub",
+            "price": 1,
+            "keeper": false,
+            "espn_id": 5615
+          },
+          {
+            "player": "Josh Freeman",
+            "price": 1,
+            "keeper": false,
+            "espn_id": 12473
+          },
+          {
+            "player": "Joseph Randle",
+            "price": 2,
+            "keeper": false,
+            "espn_id": 16013
+          },
+          {
+            "player": "Josh Gordon",
+            "price": 1,
+            "keeper": false,
+            "espn_id": 15705
+          },
+          {
+            "player": "Pierre Thomas",
+            "price": 1,
+            "keeper": false,
+            "espn_id": 10713
+          },
+          {
+            "player": "Marcel Reece",
+            "price": 1,
+            "keeper": false,
+            "espn_id": 11717
+          }
+        ],
+        "Jodi": [
+          {
+            "player": "Doug Martin",
+            "price": 31,
+            "keeper": true,
+            "espn_id": 14885
+          },
+          {
+            "player": "Stevan Ridley",
+            "price": 9,
+            "keeper": true,
+            "espn_id": 14028
+          },
+          {
+            "player": "Russell Wilson",
+            "price": 4,
+            "keeper": true,
+            "espn_id": 14881
+          },
+          {
+            "player": "Reggie Bush",
+            "price": 28,
+            "keeper": false,
+            "espn_id": 9588
+          },
+          {
+            "player": "Roddy White",
+            "price": 33,
+            "keeper": false,
+            "espn_id": 8442
+          },
+          {
+            "player": "Dwayne Bowe",
+            "price": 18,
+            "keeper": false,
+            "espn_id": 10467
+          },
+          {
+            "player": "BenJarvus Green-Ellis",
+            "price": 12,
+            "keeper": false,
+            "espn_id": 11754
+          },
+          {
+            "player": "Giovani Bernard",
+            "price": 14,
+            "keeper": false,
+            "espn_id": 15826
+          },
+          {
+            "player": "Tavon Austin",
+            "price": 13,
+            "keeper": false,
+            "espn_id": 15786
+          },
+          {
+            "player": "Matt Bryant",
+            "price": 1,
+            "keeper": false,
+            "espn_id": 4333
+          },
+          {
+            "player": "Cecil Shorts III",
+            "price": 8,
+            "keeper": false,
+            "espn_id": 14184
+          },
+          {
+            "player": "Andre Brown",
+            "price": 8,
+            "keeper": false,
+            "espn_id": 12490
+          },
+          {
+            "player": "Jordan Cameron",
+            "price": 2,
+            "keeper": false,
+            "espn_id": 14189
+          },
+          {
+            "player": "Ben Tate",
+            "price": 9,
+            "keeper": false,
+            "espn_id": 13210
+          },
+          {
+            "player": "Alex Smith",
+            "price": 1,
+            "keeper": false,
+            "espn_id": 8416
+          },
+          {
+            "player": "Cardinals D/ST",
+            "price": 1,
+            "keeper": false,
+            "espn_id": -16022
+          },
+          {
+            "player": "Kenbrell Thompkins",
+            "price": 1,
+            "keeper": false,
+            "espn_id": 16381
+          }
+        ],
+        "Raman": [
+          {
+            "player": "Trent Richardson",
+            "price": 22,
+            "keeper": true,
+            "espn_id": 14884
+          },
+          {
+            "player": "Peyton Manning",
+            "price": 18,
+            "keeper": true,
+            "espn_id": 1428
+          },
+          {
+            "player": "Robert Griffin",
+            "price": 12,
+            "keeper": true,
+            "espn_id": 14875
+          },
+          {
+            "player": "Mark Ingram II",
+            "price": 6,
+            "keeper": false,
+            "espn_id": 13981
+          },
+          {
+            "player": "Danny Amendola",
+            "price": 13,
+            "keeper": false,
+            "espn_id": 11674
+          },
+          {
+            "player": "Randall Cobb",
+            "price": 32,
+            "keeper": false,
+            "espn_id": 14053
+          },
+          {
+            "player": "Daryl Richardson",
+            "price": 11,
+            "keeper": false,
+            "espn_id": 15111
+          },
+          {
+            "player": "Anquan Boldin",
+            "price": 7,
+            "keeper": false,
+            "espn_id": 4512
+          },
+          {
+            "player": "Vernon Davis",
+            "price": 8,
+            "keeper": false,
+            "espn_id": 9592
+          },
+          {
+            "player": "DeSean Jackson",
+            "price": 8,
+            "keeper": false,
+            "espn_id": 11283
+          },
+          {
+            "player": "Rob Gronkowski",
+            "price": 16,
+            "keeper": false,
+            "espn_id": 13229
+          },
+          {
+            "player": "49ers D/ST",
+            "price": 8,
+            "keeper": false,
+            "espn_id": -16025
+          },
+          {
+            "player": "Eddie Lacy",
+            "price": 30,
+            "keeper": false,
+            "espn_id": 15848
+          },
+          {
+            "player": "Andy Dalton",
+            "price": 3,
+            "keeper": false,
+            "espn_id": 14012
+          },
+          {
+            "player": "Ravens D/ST",
+            "price": 2,
+            "keeper": false,
+            "espn_id": -16033
+          },
+          {
+            "player": "Greg Zuerlein",
+            "price": 3,
+            "keeper": false,
+            "espn_id": 14993
+          },
+          {
+            "player": "Denard Robinson",
+            "price": 1,
+            "keeper": false,
+            "espn_id": 15951
+          }
+        ],
+        "Greg": [
+          {
+            "player": "A.J. Green",
+            "price": 23,
+            "keeper": true,
+            "espn_id": 13983
+          },
+          {
+            "player": "Alfred Morris",
+            "price": 2,
+            "keeper": true,
+            "espn_id": 15009
+          },
+          {
+            "player": "Colin Kaepernick",
+            "price": 2,
+            "keeper": true,
+            "espn_id": 14001
+          },
+          {
+            "player": "LeSean McCoy",
+            "price": 61,
+            "keeper": false,
+            "espn_id": 12514
+          },
+          {
+            "player": "DeMarco Murray",
+            "price": 25,
+            "keeper": false,
+            "espn_id": 14005
+          },
+          {
+            "player": "Dez Bryant",
+            "price": 45,
+            "keeper": false,
+            "espn_id": 13215
+          },
+          {
+            "player": "Hakeem Nicks",
+            "price": 10,
+            "keeper": false,
+            "espn_id": 12586
+          },
+          {
+            "player": "Jason Witten",
+            "price": 10,
+            "keeper": false,
+            "espn_id": 4527
+          },
+          {
+            "player": "Shane Vereen",
+            "price": 8,
+            "keeper": false,
+            "espn_id": 14017
+          },
+          {
+            "player": "Lance Moore",
+            "price": 3,
+            "keeper": false,
+            "espn_id": 9400
+          },
+          {
+            "player": "Bengals D/ST",
+            "price": 2,
+            "keeper": false,
+            "espn_id": -16004
+          },
+          {
+            "player": "Dan Bailey",
+            "price": 1,
+            "keeper": false,
+            "espn_id": 14322
+          },
+          {
+            "player": "Kenny Britt",
+            "price": 3,
+            "keeper": false,
+            "espn_id": 12556
+          },
+          {
+            "player": "Brandon Pettigrew",
+            "price": 1,
+            "keeper": false,
+            "espn_id": 12549
+          },
+          {
+            "player": "Jay Cutler",
+            "price": 1,
+            "keeper": false,
+            "espn_id": 9597
+          },
+          {
+            "player": "Bryce Brown",
+            "price": 1,
+            "keeper": false,
+            "espn_id": 15092
+          },
+          {
+            "player": "Roy Helu",
+            "price": 1,
+            "keeper": false,
+            "espn_id": 14192
+          }
+        ],
+        "Elisa": [
+          {
+            "player": "Arian Foster",
+            "price": 62,
+            "keeper": true,
+            "espn_id": 12497
+          },
+          {
+            "player": "C.J. Spiller",
+            "price": 6,
+            "keeper": true,
+            "espn_id": 13203
+          },
+          {
+            "player": "Andrew Luck",
+            "price": 5,
+            "keeper": true,
+            "espn_id": 14874
+          },
+          {
+            "player": "Jimmy Graham",
+            "price": 35,
+            "keeper": false,
+            "espn_id": 13232
+          },
+          {
+            "player": "Wes Welker",
+            "price": 29,
+            "keeper": false,
+            "espn_id": 5941
+          },
+          {
+            "player": "Reggie Wayne",
+            "price": 22,
+            "keeper": false,
+            "espn_id": 2578
+          },
+          {
+            "player": "Ahmad Bradshaw",
+            "price": 6,
+            "keeper": false,
+            "espn_id": 10693
+          },
+          {
+            "player": "T.Y. Hilton",
+            "price": 5,
+            "keeper": false,
+            "espn_id": 14924
+          },
+          {
+            "player": "Justin Tucker",
+            "price": 3,
+            "keeper": false,
+            "espn_id": 15683
+          },
+          {
+            "player": "Fred Jackson",
+            "price": 7,
+            "keeper": false,
+            "espn_id": 10195
+          },
+          {
+            "player": "Mike Williams",
+            "price": 4,
+            "keeper": false,
+            "espn_id": 13489
+          },
+          {
+            "player": "Broncos D/ST",
+            "price": 1,
+            "keeper": false,
+            "espn_id": -16007
+          },
+          {
+            "player": "Ben Roethlisberger",
+            "price": 2,
+            "keeper": false,
+            "espn_id": 5536
+          },
+          {
+            "player": "Chris Givens",
+            "price": 2,
+            "keeper": false,
+            "espn_id": 15078
+          },
+          {
+            "player": "Bernard Pierce",
+            "price": 2,
+            "keeper": false,
+            "espn_id": 14891
+          },
+          {
+            "player": "Fred Davis",
+            "price": 1,
+            "keeper": false,
+            "espn_id": 11282
+          },
+          {
+            "player": "Kendall Wright",
+            "price": 1,
+            "keeper": false,
+            "espn_id": 14909
+          }
+        ],
+        "Lance": [
+          {
+            "player": "Matt Ryan",
+            "price": 9,
+            "keeper": true,
+            "espn_id": 11237
+          },
+          {
+            "player": "Torrey Smith",
+            "price": 2,
+            "keeper": true,
+            "espn_id": 14032
+          },
+          {
+            "player": "Ray Rice",
+            "price": 65,
+            "keeper": false,
+            "espn_id": 11289
+          },
+          {
+            "player": "Cam Newton",
+            "price": 32,
+            "keeper": false,
+            "espn_id": 13994
+          },
+          {
+            "player": "Steve Smith Sr.",
+            "price": 9,
+            "keeper": false,
+            "espn_id": 2622
+          },
+          {
+            "player": "James Jones",
+            "price": 13,
+            "keeper": false,
+            "espn_id": 10522
+          },
+          {
+            "player": "Blair Walsh",
+            "price": 2,
+            "keeper": false,
+            "espn_id": 15058
+          },
+          {
+            "player": "Texans D/ST",
+            "price": 6,
+            "keeper": false,
+            "espn_id": -16034
+          },
+          {
+            "player": "Eric Decker",
+            "price": 10,
+            "keeper": false,
+            "espn_id": 13271
+          },
+          {
+            "player": "Tony Gonzalez",
+            "price": 20,
+            "keeper": false,
+            "espn_id": 1231
+          },
+          {
+            "player": "Pierre Garcon",
+            "price": 10,
+            "keeper": false,
+            "espn_id": 11439
+          },
+          {
+            "player": "DeAngelo Williams",
+            "price": 5,
+            "keeper": false,
+            "espn_id": 9613
+          },
+          {
+            "player": "Justin Blackmon",
+            "price": 2,
+            "keeper": false,
+            "espn_id": 14907
+          },
+          {
+            "player": "Phil Dawson",
+            "price": 4,
+            "keeper": false,
+            "espn_id": 1440
+          },
+          {
+            "player": "Danny Woodhead",
+            "price": 5,
+            "keeper": false,
+            "espn_id": 11788
+          },
+          {
+            "player": "Michael Vick",
+            "price": 4,
+            "keeper": false,
+            "espn_id": 2549
+          },
+          {
+            "player": "LaMichael James",
+            "price": 2,
+            "keeper": false,
+            "espn_id": 14890
+          }
+        ],
+        "Steve": [
+          {
+            "player": "Steven Jackson",
+            "price": 29,
+            "keeper": true,
+            "espn_id": 5549
+          },
+          {
+            "player": "Marshawn Lynch",
+            "price": 31,
+            "keeper": true,
+            "espn_id": 10456
+          },
+          {
+            "player": "Julio Jones",
+            "price": 29,
+            "keeper": true,
+            "espn_id": 13982
+          },
+          {
+            "player": "Jamaal Charles",
+            "price": 66,
+            "keeper": false,
+            "espn_id": 11307
+          },
+          {
+            "player": "Tom Brady",
+            "price": 26,
+            "keeper": false,
+            "espn_id": 2330
+          },
+          {
+            "player": "Patriots D/ST",
+            "price": 2,
+            "keeper": false,
+            "espn_id": -16017
+          },
+          {
+            "player": "Sidney Rice",
+            "price": 4,
+            "keeper": false,
+            "espn_id": 10488
+          },
+          {
+            "player": "Miles Austin",
+            "price": 1,
+            "keeper": false,
+            "espn_id": 10147
+          },
+          {
+            "player": "Matt Prater",
+            "price": 2,
+            "keeper": false,
+            "espn_id": 11122
+          },
+          {
+            "player": "Antonio Gates",
+            "price": 2,
+            "keeper": false,
+            "espn_id": 5362
+          },
+          {
+            "player": "Vick Ballard",
+            "price": 2,
+            "keeper": false,
+            "espn_id": 14898
+          },
+          {
+            "player": "Joe Flacco",
+            "price": 1,
+            "keeper": false,
+            "espn_id": 11252
+          },
+          {
+            "player": "Alshon Jeffery",
+            "price": 1,
+            "keeper": false,
+            "espn_id": 14912
+          },
+          {
+            "player": "Dolphins D/ST",
+            "price": 1,
+            "keeper": false,
+            "espn_id": -16015
+          },
+          {
+            "player": "Ronnie Hillman",
+            "price": 1,
+            "keeper": false,
+            "espn_id": 14895
+          },
+          {
+            "player": "Philip Rivers",
+            "price": 1,
+            "keeper": false,
+            "espn_id": 5529
+          },
+          {
+            "player": "Toby Gerhart",
+            "price": 1,
+            "keeper": false,
+            "espn_id": 13211
+          }
+        ],
+        "Jackie": [
+          {
+            "player": "Adrian Peterson",
+            "price": 31,
+            "keeper": true,
+            "espn_id": 10452
+          },
+          {
+            "player": "Maurice Jones-Drew",
+            "price": 33,
+            "keeper": true,
+            "espn_id": 9646
+          },
+          {
+            "player": "Vincent Jackson",
+            "price": 14,
+            "keeper": true,
+            "espn_id": 8475
+          },
+          {
+            "player": "Andre Johnson",
+            "price": 32,
+            "keeper": false,
+            "espn_id": 4461
+          },
+          {
+            "player": "Aaron Rodgers",
+            "price": 45,
+            "keeper": false,
+            "espn_id": 8439
+          },
+          {
+            "player": "Seahawks D/ST",
+            "price": 7,
+            "keeper": false,
+            "espn_id": -16026
+          },
+          {
+            "player": "Jordy Nelson",
+            "price": 11,
+            "keeper": false,
+            "espn_id": 11270
+          },
+          {
+            "player": "Ryan Mathews",
+            "price": 5,
+            "keeper": false,
+            "espn_id": 13204
+          },
+          {
+            "player": "Eli Manning",
+            "price": 4,
+            "keeper": false,
+            "espn_id": 5526
+          },
+          {
+            "player": "Stephen Gostkowski",
+            "price": 2,
+            "keeper": false,
+            "espn_id": 9704
+          },
+          {
+            "player": "Rashard Mendenhall",
+            "price": 8,
+            "keeper": false,
+            "espn_id": 11257
+          },
+          {
+            "player": "Kyle Rudolph",
+            "price": 1,
+            "keeper": false,
+            "espn_id": 14054
+          },
+          {
+            "player": "Rams D/ST",
+            "price": 1,
+            "keeper": false,
+            "espn_id": -16014
+          },
+          {
+            "player": "Martellus Bennett",
+            "price": 3,
+            "keeper": false,
+            "espn_id": 11295
+          },
+          {
+            "player": "Isaiah Pead",
+            "price": 1,
+            "keeper": false,
+            "espn_id": 14888
+          },
+          {
+            "player": "Sam Bradford",
+            "price": 1,
+            "keeper": false,
+            "espn_id": 13197
+          },
+          {
+            "player": "Sebastian Janikowski",
+            "price": 1,
+            "keeper": false,
+            "espn_id": 2148
+          }
+        ],
+        "Jason": [
+          {
+            "player": "Calvin Johnson",
+            "price": 46,
+            "keeper": true,
+            "espn_id": 10447
+          },
+          {
+            "player": "Drew Brees",
+            "price": 38,
+            "keeper": false,
+            "espn_id": 2580
+          },
+          {
+            "player": "Victor Cruz",
+            "price": 24,
+            "keeper": false,
+            "espn_id": 13553
+          },
+          {
+            "player": "Montee Ball",
+            "price": 26,
+            "keeper": false,
+            "espn_id": 15823
+          },
+          {
+            "player": "Marques Colston",
+            "price": 21,
+            "keeper": false,
+            "espn_id": 9838
+          },
+          {
+            "player": "Brandon Weeden",
+            "price": 4,
+            "keeper": false,
+            "espn_id": 14878
+          },
+          {
+            "player": "Chris Ivory",
+            "price": 14,
+            "keeper": false,
+            "espn_id": 13587
+          },
+          {
+            "player": "Lamar Miller",
+            "price": 15,
+            "keeper": false,
+            "espn_id": 14886
+          },
+          {
+            "player": "Greg Olsen",
+            "price": 1,
+            "keeper": false,
+            "espn_id": 10475
+          },
+          {
+            "player": "Jermichael Finley",
+            "price": 4,
+            "keeper": false,
+            "espn_id": 11325
+          },
+          {
+            "player": "Randy Bullock",
+            "price": 1,
+            "keeper": false,
+            "espn_id": 15091
+          },
+          {
+            "player": "Cowboys D/ST",
+            "price": 1,
+            "keeper": false,
+            "espn_id": -16006
+          },
+          {
+            "player": "Jonathan Stewart",
+            "price": 1,
+            "keeper": false,
+            "espn_id": 11247
+          },
+          {
+            "player": "Michael Bush",
+            "price": 1,
+            "keeper": false,
+            "espn_id": 10544
+          },
+          {
+            "player": "Mikel Leshoure",
+            "price": 1,
+            "keeper": false,
+            "espn_id": 14052
+          },
+          {
+            "player": "Shonn Greene",
+            "price": 1,
+            "keeper": false,
+            "espn_id": 12500
+          },
+          {
+            "player": "Michael Floyd",
+            "price": 1,
+            "keeper": false,
+            "espn_id": 14908
+          }
+        ],
+        "Rob": [
+          {
+            "player": "Brandon Marshall",
+            "price": 25,
+            "keeper": true,
+            "espn_id": 9705
+          },
+          {
+            "player": "Darren Sproles",
+            "price": 32,
+            "keeper": true,
+            "espn_id": 8544
+          },
+          {
+            "player": "David Wilson",
+            "price": 29,
+            "keeper": true,
+            "espn_id": 14887
+          },
+          {
+            "player": "Chris Johnson",
+            "price": 27,
+            "keeper": false,
+            "espn_id": 11258
+          },
+          {
+            "player": "Demaryius Thomas",
+            "price": 37,
+            "keeper": false,
+            "espn_id": 13216
+          },
+          {
+            "player": "Matthew Stafford",
+            "price": 16,
+            "keeper": false,
+            "espn_id": 12483
+          },
+          {
+            "player": "Greg Jennings",
+            "price": 4,
+            "keeper": false,
+            "espn_id": 9638
+          },
+          {
+            "player": "Steve Johnson",
+            "price": 4,
+            "keeper": false,
+            "espn_id": 11458
+          },
+          {
+            "player": "Owen Daniels",
+            "price": 3,
+            "keeper": false,
+            "espn_id": 9684
+          },
+          {
+            "player": "Steelers D/ST",
+            "price": 1,
+            "keeper": false,
+            "espn_id": -16023
+          },
+          {
+            "player": "Jacquizz Rodgers",
+            "price": 5,
+            "keeper": false,
+            "espn_id": 14193
+          },
+          {
+            "player": "Carson Palmer",
+            "price": 4,
+            "keeper": false,
+            "espn_id": 4459
+          },
+          {
+            "player": "Johnathan Franklin",
+            "price": 2,
+            "keeper": false,
+            "espn_id": 15925
+          },
+          {
+            "player": "Josh Brown",
+            "price": 1,
+            "keeper": false,
+            "espn_id": 4680
+          },
+          {
+            "player": "Brandon Myers",
+            "price": 4,
+            "keeper": false,
+            "espn_id": 12705
+          },
+          {
+            "player": "Packers D/ST",
+            "price": 1,
+            "keeper": false,
+            "espn_id": -16009
+          },
+          {
+            "player": "DeAndre Hopkins",
+            "price": 1,
+            "keeper": false,
+            "espn_id": 15795
+          }
+        ]
+      }
+    },
+    "2014": {
+      "owners": {
+        "Adam": [
+          {
+            "player": "Matt Forte",
+            "price": 48,
+            "keeper": true,
+            "espn_id": 11278
+          },
+          {
+            "player": "Antonio Brown",
+            "price": 13,
+            "keeper": true,
+            "espn_id": 13934
+          },
+          {
+            "player": "Julio Jones",
+            "price": 6,
+            "keeper": true,
+            "espn_id": 13982
+          },
+          {
+            "player": "LeSean McCoy",
+            "price": 60,
+            "keeper": false,
+            "espn_id": 12514
+          },
+          {
+            "player": "Tony Romo",
+            "price": 8,
+            "keeper": false,
+            "espn_id": 5209
+          },
+          {
+            "player": "Toby Gerhart",
+            "price": 19,
+            "keeper": false,
+            "espn_id": 13211
+          },
+          {
+            "player": "Sammy Watkins",
+            "price": 10,
+            "keeper": false,
+            "espn_id": 16725
+          },
+          {
+            "player": "Jason Witten",
+            "price": 11,
+            "keeper": false,
+            "espn_id": 4527
+          },
+          {
+            "player": "Alex Smith",
+            "price": 4,
+            "keeper": false,
+            "espn_id": 8416
+          },
+          {
+            "player": "James Jones",
+            "price": 1,
+            "keeper": false,
+            "espn_id": 10522
+          },
+          {
+            "player": "Bengals D/ST",
+            "price": 8,
+            "keeper": false,
+            "espn_id": -16004
+          },
+          {
+            "player": "Robbie Gould",
+            "price": 1,
+            "keeper": false,
+            "espn_id": 9354
+          },
+          {
+            "player": "Devonta Freeman",
+            "price": 1,
+            "keeper": false,
+            "espn_id": 16944
+          },
+          {
+            "player": "De'Anthony Thomas",
+            "price": 1,
+            "keeper": false,
+            "espn_id": 16945
+          },
+          {
+            "player": "Kelvin Benjamin",
+            "price": 1,
+            "keeper": false,
+            "espn_id": 16730
+          },
+          {
+            "player": "Blake Bortles",
+            "price": 1,
+            "keeper": false,
+            "espn_id": 16724
+          },
+          {
+            "player": "Josh Gordon",
+            "price": 1,
+            "keeper": false,
+            "espn_id": 15705
+          }
+        ],
+        "Jodi": [
+          {
+            "player": "Giovani Bernard",
+            "price": 15,
+            "keeper": true,
+            "espn_id": 15826
+          },
+          {
+            "player": "Russell Wilson",
+            "price": 5,
+            "keeper": true,
+            "espn_id": 14881
+          },
+          {
+            "player": "Jordan Cameron",
+            "price": 3,
+            "keeper": true,
+            "espn_id": 14189
+          },
+          {
+            "player": "Alfred Morris",
+            "price": 22,
+            "keeper": false,
+            "espn_id": 15009
+          },
+          {
+            "player": "Percy Harvin",
+            "price": 14,
+            "keeper": false,
+            "espn_id": 12569
+          },
+          {
+            "player": "Ray Rice",
+            "price": 22,
+            "keeper": false,
+            "espn_id": 11289
+          },
+          {
+            "player": "Michael Crabtree",
+            "price": 17,
+            "keeper": false,
+            "espn_id": 12563
+          },
+          {
+            "player": "Bernard Pierce",
+            "price": 6,
+            "keeper": false,
+            "espn_id": 14891
+          },
+          {
+            "player": "Nick Foles",
+            "price": 20,
+            "keeper": false,
+            "espn_id": 14877
+          },
+          {
+            "player": "Kendall Wright",
+            "price": 9,
+            "keeper": false,
+            "espn_id": 14909
+          },
+          {
+            "player": "Terrance Williams",
+            "price": 8,
+            "keeper": false,
+            "espn_id": 15878
+          },
+          {
+            "player": "Joique Bell",
+            "price": 20,
+            "keeper": false,
+            "espn_id": 13536
+          },
+          {
+            "player": "Khiry Robinson",
+            "price": 4,
+            "keeper": false,
+            "espn_id": 16530
+          },
+          {
+            "player": "Martellus Bennett",
+            "price": 3,
+            "keeper": false,
+            "espn_id": 11295
+          },
+          {
+            "player": "Blair Walsh",
+            "price": 2,
+            "keeper": false,
+            "espn_id": 15058
+          },
+          {
+            "player": "Markus Wheaton",
+            "price": 1,
+            "keeper": false,
+            "espn_id": 15873
+          },
+          {
+            "player": "Texans D/ST",
+            "price": 4,
+            "keeper": false,
+            "espn_id": -16034
+          }
+        ],
+        "Raman": [
+          {
+            "player": "Eddie Lacy",
+            "price": 33,
+            "keeper": true,
+            "espn_id": 15848
+          },
+          {
+            "player": "Peyton Manning",
+            "price": 20,
+            "keeper": true,
+            "espn_id": 1428
+          },
+          {
+            "player": "DeSean Jackson",
+            "price": 9,
+            "keeper": true,
+            "espn_id": 11283
+          },
+          {
+            "player": "Vincent Jackson",
+            "price": 23,
+            "keeper": false,
+            "espn_id": 8475
+          },
+          {
+            "player": "Wes Welker",
+            "price": 21,
+            "keeper": false,
+            "espn_id": 5941
+          },
+          {
+            "player": "Tom Brady",
+            "price": 12,
+            "keeper": false,
+            "espn_id": 2330
+          },
+          {
+            "player": "Frank Gore",
+            "price": 15,
+            "keeper": false,
+            "espn_id": 8479
+          },
+          {
+            "player": "Steven Jackson",
+            "price": 7,
+            "keeper": false,
+            "espn_id": 5549
+          },
+          {
+            "player": "Fred Jackson",
+            "price": 3,
+            "keeper": false,
+            "espn_id": 10195
+          },
+          {
+            "player": "Torrey Smith",
+            "price": 9,
+            "keeper": false,
+            "espn_id": 14032
+          },
+          {
+            "player": "Jordan Reed",
+            "price": 4,
+            "keeper": false,
+            "espn_id": 15860
+          },
+          {
+            "player": "Bishop Sankey",
+            "price": 14,
+            "keeper": false,
+            "espn_id": 16794
+          },
+          {
+            "player": "Stephen Gostkowski",
+            "price": 2,
+            "keeper": false,
+            "espn_id": 9704
+          },
+          {
+            "player": "Rams D/ST",
+            "price": 7,
+            "keeper": false,
+            "espn_id": -16014
+          },
+          {
+            "player": "Carson Palmer",
+            "price": 2,
+            "keeper": false,
+            "espn_id": 4459
+          },
+          {
+            "player": "Panthers D/ST",
+            "price": 7,
+            "keeper": false,
+            "espn_id": -16029
+          },
+          {
+            "player": "Eric Ebron",
+            "price": 1,
+            "keeper": false,
+            "espn_id": 16732
+          }
+        ],
+        "Greg": [
+          {
+            "player": "DeMarco Murray",
+            "price": 28,
+            "keeper": true,
+            "espn_id": 14005
+          },
+          {
+            "player": "A.J. Green",
+            "price": 25,
+            "keeper": true,
+            "espn_id": 13983
+          },
+          {
+            "player": "Randall Cobb",
+            "price": 2,
+            "keeper": true,
+            "espn_id": 14053
+          },
+          {
+            "player": "Cam Newton",
+            "price": 16,
+            "keeper": false,
+            "espn_id": 13994
+          },
+          {
+            "player": "Reggie Bush",
+            "price": 32,
+            "keeper": false,
+            "espn_id": 9588
+          },
+          {
+            "player": "Roddy White",
+            "price": 16,
+            "keeper": false,
+            "espn_id": 8442
+          },
+          {
+            "player": "Vernon Davis",
+            "price": 16,
+            "keeper": false,
+            "espn_id": 9592
+          },
+          {
+            "player": "Andy Dalton",
+            "price": 4,
+            "keeper": false,
+            "espn_id": 14012
+          },
+          {
+            "player": "Pierre Thomas",
+            "price": 10,
+            "keeper": false,
+            "espn_id": 10713
+          },
+          {
+            "player": "Darren Sproles",
+            "price": 4,
+            "keeper": false,
+            "espn_id": 8544
+          },
+          {
+            "player": "Lamar Miller",
+            "price": 3,
+            "keeper": false,
+            "espn_id": 14886
+          },
+          {
+            "player": "Brandin Cooks",
+            "price": 11,
+            "keeper": false,
+            "espn_id": 16731
+          },
+          {
+            "player": "Mike Wallace",
+            "price": 4,
+            "keeper": false,
+            "espn_id": 12601
+          },
+          {
+            "player": "Greg Olsen",
+            "price": 7,
+            "keeper": false,
+            "espn_id": 10475
+          },
+          {
+            "player": "Mason Crosby",
+            "price": 2,
+            "keeper": false,
+            "espn_id": 10636
+          },
+          {
+            "player": "Cardinals D/ST",
+            "price": 3,
+            "keeper": false,
+            "espn_id": -16022
+          },
+          {
+            "player": "Mike Evans",
+            "price": 5,
+            "keeper": false,
+            "espn_id": 16737
+          }
+        ],
+        "Elisa": [
+          {
+            "player": "Jimmy Graham",
+            "price": 39,
+            "keeper": true,
+            "espn_id": 13232
+          },
+          {
+            "player": "C.J. Spiller",
+            "price": 7,
+            "keeper": true,
+            "espn_id": 13203
+          },
+          {
+            "player": "Andrew Luck",
+            "price": 6,
+            "keeper": true,
+            "espn_id": 14874
+          },
+          {
+            "player": "Dez Bryant",
+            "price": 45,
+            "keeper": false,
+            "espn_id": 13215
+          },
+          {
+            "player": "Jeremy Maclin",
+            "price": 6,
+            "keeper": false,
+            "espn_id": 12579
+          },
+          {
+            "player": "T.Y. Hilton",
+            "price": 11,
+            "keeper": false,
+            "espn_id": 14924
+          },
+          {
+            "player": "Ryan Mathews",
+            "price": 15,
+            "keeper": false,
+            "espn_id": 13204
+          },
+          {
+            "player": "Golden Tate",
+            "price": 8,
+            "keeper": false,
+            "espn_id": 13217
+          },
+          {
+            "player": "Rashad Jennings",
+            "price": 24,
+            "keeper": false,
+            "espn_id": 12503
+          },
+          {
+            "player": "Maurice Jones-Drew",
+            "price": 5,
+            "keeper": false,
+            "espn_id": 9646
+          },
+          {
+            "player": "Tavon Austin",
+            "price": 3,
+            "keeper": false,
+            "espn_id": 15786
+          },
+          {
+            "player": "49ers D/ST",
+            "price": 4,
+            "keeper": false,
+            "espn_id": -16025
+          },
+          {
+            "player": "Justin Tucker",
+            "price": 2,
+            "keeper": false,
+            "espn_id": 15683
+          },
+          {
+            "player": "Andre Williams",
+            "price": 3,
+            "keeper": false,
+            "espn_id": 16889
+          },
+          {
+            "player": "Eli Manning",
+            "price": 3,
+            "keeper": false,
+            "espn_id": 5526
+          },
+          {
+            "player": "Zach Ertz",
+            "price": 3,
+            "keeper": false,
+            "espn_id": 15835
+          },
+          {
+            "player": "Riley Cooper",
+            "price": 4,
+            "keeper": false,
+            "espn_id": 13225
+          }
+        ],
+        "Lance": [
+          {
+            "player": "Pierre Garcon",
+            "price": 11,
+            "keeper": true,
+            "espn_id": 11439
+          },
+          {
+            "player": "Matt Ryan",
+            "price": 10,
+            "keeper": true,
+            "espn_id": 11237
+          },
+          {
+            "player": "Cordarrelle Patterson",
+            "price": 2,
+            "keeper": true,
+            "espn_id": 15807
+          },
+          {
+            "player": "Larry Fitzgerald",
+            "price": 27,
+            "keeper": false,
+            "espn_id": 5528
+          },
+          {
+            "player": "Aaron Rodgers",
+            "price": 47,
+            "keeper": false,
+            "espn_id": 8439
+          },
+          {
+            "player": "Le'Veon Bell",
+            "price": 40,
+            "keeper": false,
+            "espn_id": 15825
+          },
+          {
+            "player": "Shane Vereen",
+            "price": 17,
+            "keeper": false,
+            "espn_id": 14017
+          },
+          {
+            "player": "Stevan Ridley",
+            "price": 4,
+            "keeper": false,
+            "espn_id": 14028
+          },
+          {
+            "player": "Emmanuel Sanders",
+            "price": 13,
+            "keeper": false,
+            "espn_id": 13295
+          },
+          {
+            "player": "Dennis Pitta",
+            "price": 9,
+            "keeper": false,
+            "espn_id": 13231
+          },
+          {
+            "player": "Steven Hauschka",
+            "price": 4,
+            "keeper": false,
+            "espn_id": 11923
+          },
+          {
+            "player": "Broncos D/ST",
+            "price": 5,
+            "keeper": false,
+            "espn_id": -16007
+          },
+          {
+            "player": "Greg Jennings",
+            "price": 3,
+            "keeper": false,
+            "espn_id": 9638
+          },
+          {
+            "player": "Knile Davis",
+            "price": 1,
+            "keeper": false,
+            "espn_id": 15832
+          },
+          {
+            "player": "Joe Flacco",
+            "price": 1,
+            "keeper": false,
+            "espn_id": 11252
+          },
+          {
+            "player": "Steve Smith Sr.",
+            "price": 2,
+            "keeper": false,
+            "espn_id": 2622
+          },
+          {
+            "player": "Justin Hunter",
+            "price": 4,
+            "keeper": false,
+            "espn_id": 15845
+          }
+        ],
+        "Steve": [
+          {
+            "player": "Marshawn Lynch",
+            "price": 34,
+            "keeper": true,
+            "espn_id": 10456
+          },
+          {
+            "player": "Keenan Allen",
+            "price": 9,
+            "keeper": true,
+            "espn_id": 15818
+          },
+          {
+            "player": "Alshon Jeffery",
+            "price": 2,
+            "keeper": true,
+            "espn_id": 14912
+          },
+          {
+            "player": "Brandon Marshall",
+            "price": 46,
+            "keeper": false,
+            "espn_id": 9705
+          },
+          {
+            "player": "Rob Gronkowski",
+            "price": 30,
+            "keeper": false,
+            "espn_id": 13229
+          },
+          {
+            "player": "Ben Tate",
+            "price": 40,
+            "keeper": false,
+            "espn_id": 13210
+          },
+          {
+            "player": "Jay Cutler",
+            "price": 4,
+            "keeper": false,
+            "espn_id": 9597
+          },
+          {
+            "player": "Michael Floyd",
+            "price": 10,
+            "keeper": false,
+            "espn_id": 14908
+          },
+          {
+            "player": "Philip Rivers",
+            "price": 6,
+            "keeper": false,
+            "espn_id": 5529
+          },
+          {
+            "player": "Robert Griffin",
+            "price": 11,
+            "keeper": false,
+            "espn_id": 14875
+          },
+          {
+            "player": "Eagles D/ST",
+            "price": 2,
+            "keeper": false,
+            "espn_id": -16021
+          },
+          {
+            "player": "Darren McFadden",
+            "price": 1,
+            "keeper": false,
+            "espn_id": 11238
+          },
+          {
+            "player": "Greg Zuerlein",
+            "price": 1,
+            "keeper": false,
+            "espn_id": 14993
+          },
+          {
+            "player": "Bills D/ST",
+            "price": 1,
+            "keeper": false,
+            "espn_id": -16002
+          },
+          {
+            "player": "James Starks",
+            "price": 1,
+            "keeper": false,
+            "espn_id": 13214
+          },
+          {
+            "player": "Danny Amendola",
+            "price": 1,
+            "keeper": false,
+            "espn_id": 11674
+          },
+          {
+            "player": "Chris Ivory",
+            "price": 1,
+            "keeper": false,
+            "espn_id": 13587
+          }
+        ],
+        "Jackie": [
+          {
+            "player": "Adrian Peterson",
+            "price": 34,
+            "keeper": true,
+            "espn_id": 3776
+          },
+          {
+            "player": "Julius Thomas",
+            "price": 18,
+            "keeper": true,
+            "espn_id": 14204
+          },
+          {
+            "player": "Zac Stacy",
+            "price": 2,
+            "keeper": true,
+            "espn_id": 15996
+          },
+          {
+            "player": "Jordy Nelson",
+            "price": 42,
+            "keeper": false,
+            "espn_id": 11270
+          },
+          {
+            "player": "Victor Cruz",
+            "price": 21,
+            "keeper": false,
+            "espn_id": 13553
+          },
+          {
+            "player": "Andre Johnson",
+            "price": 22,
+            "keeper": false,
+            "espn_id": 4461
+          },
+          {
+            "player": "Colin Kaepernick",
+            "price": 16,
+            "keeper": false,
+            "espn_id": 14001
+          },
+          {
+            "player": "Seahawks D/ST",
+            "price": 12,
+            "keeper": false,
+            "espn_id": -16026
+          },
+          {
+            "player": "Trent Richardson",
+            "price": 15,
+            "keeper": false,
+            "espn_id": 14884
+          },
+          {
+            "player": "Matt Prater",
+            "price": 2,
+            "keeper": false,
+            "espn_id": 11122
+          },
+          {
+            "player": "DeAngelo Williams",
+            "price": 3,
+            "keeper": false,
+            "espn_id": 9613
+          },
+          {
+            "player": "Kenny Britt",
+            "price": 3,
+            "keeper": false,
+            "espn_id": 12556
+          },
+          {
+            "player": "Johnny Manziel",
+            "price": 2,
+            "keeper": false,
+            "espn_id": 16736
+          },
+          {
+            "player": "Sam Bradford",
+            "price": 1,
+            "keeper": false,
+            "espn_id": 13197
+          },
+          {
+            "player": "Cecil Shorts III",
+            "price": 3,
+            "keeper": false,
+            "espn_id": 14184
+          },
+          {
+            "player": "Patriots D/ST",
+            "price": 1,
+            "keeper": false,
+            "espn_id": -16017
+          },
+          {
+            "player": "Heath Miller",
+            "price": 1,
+            "keeper": false,
+            "espn_id": 8444
+          }
+        ],
+        "Jason": [
+          {
+            "player": "Calvin Johnson",
+            "price": 51,
+            "keeper": true,
+            "espn_id": 10447
+          },
+          {
+            "player": "Drew Brees",
+            "price": 42,
+            "keeper": true,
+            "espn_id": 2580
+          },
+          {
+            "player": "Montee Ball",
+            "price": 29,
+            "keeper": true,
+            "espn_id": 15823
+          },
+          {
+            "player": "Arian Foster",
+            "price": 44,
+            "keeper": false,
+            "espn_id": 12497
+          },
+          {
+            "player": "Julian Edelman",
+            "price": 13,
+            "keeper": false,
+            "espn_id": 12649
+          },
+          {
+            "player": "Chris Johnson",
+            "price": 6,
+            "keeper": false,
+            "espn_id": 11258
+          },
+          {
+            "player": "Eric Decker",
+            "price": 4,
+            "keeper": false,
+            "espn_id": 13271
+          },
+          {
+            "player": "Roy Helu",
+            "price": 2,
+            "keeper": false,
+            "espn_id": 14192
+          },
+          {
+            "player": "Antonio Gates",
+            "price": 1,
+            "keeper": false,
+            "espn_id": 5362
+          },
+          {
+            "player": "Nick Novak",
+            "price": 1,
+            "keeper": false,
+            "espn_id": 9329
+          },
+          {
+            "player": "Jarrett Boykin",
+            "price": 1,
+            "keeper": false,
+            "espn_id": 15358
+          },
+          {
+            "player": "Buccaneers D/ST",
+            "price": 1,
+            "keeper": false,
+            "espn_id": -16027
+          },
+          {
+            "player": "Dan Bailey",
+            "price": 1,
+            "keeper": false,
+            "espn_id": 14322
+          },
+          {
+            "player": "Saints D/ST",
+            "price": 1,
+            "keeper": false,
+            "espn_id": -16018
+          },
+          {
+            "player": "Matt Cassel",
+            "price": 1,
+            "keeper": false,
+            "espn_id": 8644
+          },
+          {
+            "player": "Doug Baldwin",
+            "price": 1,
+            "keeper": false,
+            "espn_id": 14221
+          },
+          {
+            "player": "Delanie Walker",
+            "price": 1,
+            "keeper": false,
+            "espn_id": 9761
+          }
+        ],
+        "Rob": [
+          {
+            "player": "Demaryius Thomas",
+            "price": 41,
+            "keeper": true,
+            "espn_id": 13216
+          },
+          {
+            "player": "Matthew Stafford",
+            "price": 18,
+            "keeper": true,
+            "espn_id": 12483
+          },
+          {
+            "player": "Andre Ellington",
+            "price": 2,
+            "keeper": true,
+            "espn_id": 15893
+          },
+          {
+            "player": "Jamaal Charles",
+            "price": 62,
+            "keeper": false,
+            "espn_id": 11307
+          },
+          {
+            "player": "Doug Martin",
+            "price": 41,
+            "keeper": false,
+            "espn_id": 14885
+          },
+          {
+            "player": "Reggie Wayne",
+            "price": 8,
+            "keeper": false,
+            "espn_id": 2578
+          },
+          {
+            "player": "Marques Colston",
+            "price": 6,
+            "keeper": false,
+            "espn_id": 9838
+          },
+          {
+            "player": "Adam Vinatieri",
+            "price": 1,
+            "keeper": false,
+            "espn_id": 1097
+          },
+          {
+            "player": "Anquan Boldin",
+            "price": 1,
+            "keeper": false,
+            "espn_id": 4512
+          },
+          {
+            "player": "Chiefs D/ST",
+            "price": 2,
+            "keeper": false,
+            "espn_id": -16012
+          },
+          {
+            "player": "Knowshon Moreno",
+            "price": 1,
+            "keeper": false,
+            "espn_id": 12516
+          },
+          {
+            "player": "Kyle Rudolph",
+            "price": 1,
+            "keeper": false,
+            "espn_id": 14054
+          },
+          {
+            "player": "Dwayne Bowe",
+            "price": 2,
+            "keeper": false,
+            "espn_id": 10467
+          },
+          {
+            "player": "Danny Woodhead",
+            "price": 1,
+            "keeper": false,
+            "espn_id": 11788
+          },
+          {
+            "player": "Ryan Tannehill",
+            "price": 1,
+            "keeper": false,
+            "espn_id": 14876
+          },
+          {
+            "player": "Charles Clay",
+            "price": 1,
+            "keeper": false,
+            "espn_id": 14145
+          },
+          {
+            "player": "Carlos Hyde",
+            "price": 8,
+            "keeper": false,
+            "espn_id": 16777
+          }
+        ]
+      }
+    },
     "2016": {
       "owners": {
         "Adam": [

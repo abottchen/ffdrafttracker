@@ -1,9 +1,12 @@
 """Auction-price archive models.
 
-Per-season auction results for the league (2016-2024): what each owner paid for
-each player. A standalone dataset from the league history -- prices come from the
-league's draft sheets, while player identity, keeper status, and the ESPN player
-id come from ESPN's draft data.
+Per-season auction results for the league (2011-2014 and 2016-present; no 2015
+sheet survives): what each owner paid for each player. A standalone dataset from
+the league history -- prices come from the league's draft sheets. For 2016+,
+player identity, keeper status, and the ESPN player id come from ESPN's draft
+data. For 2011-2014 (when ESPN recorded no auction prices) names were matched to
+ESPN's season player list for ids, and keepers come from the league's keeper
+records (2011-2012 had none).
 
 Picks are grouped by owner within each season (``seasons[year].owners[owner]``)
 so the owner name isn't repeated on every pick.
