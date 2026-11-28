@@ -231,5 +231,8 @@ data/analyst-comments.jsonl
 
 # League history: raw ESPN/Yahoo captures kept locally for reference.
 # These carry account handles / GUIDs (PII) and must never be committed.
-# The scrubbed, first-names-only data/league_history.json IS committed.
-data/raw_history/
+# The scrubbed, first-names-only docs/data/league_history.json IS committed.
+# Exception: sheets/ holds the original draft spreadsheets, scrubbed of
+# author/printer metadata, and is committed.
+data/raw_history/*
+!data/raw_history/sheets/
