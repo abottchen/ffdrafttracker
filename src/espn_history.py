@@ -72,8 +72,9 @@ ESPN_SLOT = {
 }
 
 # ESPN stores given/legal first names; the league refers to these people
-# differently. (Roger and Mitch are the same person, who goes by Mitch.)
-ESPN_NAME_OVERRIDES = {"Jacqueline": "Jackie", "Roger": "Mitch"}
+# differently. (Roger and Mitch are the same person, who goes by Mitch. The
+# league has had two Jasons; the ESPN-era one is "Jason T", see 2007.)
+ESPN_NAME_OVERRIDES = {"Jacqueline": "Jackie", "Roger": "Mitch", "Jason": "Jason T"}
 
 _ACQUISITION = {
     "DRAFT": "DRAFTED",

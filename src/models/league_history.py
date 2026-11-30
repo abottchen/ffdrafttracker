@@ -5,7 +5,8 @@ regular-season record, and -- where the source platform exposes it -- every
 team's full standings and end-of-season roster with draft prices/picks.
 
 Sourced from ESPN (2012-2025) and Yahoo (2003-2011). League members are stored
-as first names only; no last names, emails, or account handles.
+as first names only (plus a last initial where two members share a first name,
+e.g. "Jason T" / "Jason L"); no last names, emails, or account handles.
 """
 
 from __future__ import annotations

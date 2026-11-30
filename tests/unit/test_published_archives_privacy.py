@@ -1,17 +1,23 @@
 """Guard: published league-history archives must never leak owner last names.
 
 The archives in ``docs/data/`` are served publicly via GitHub Pages. Owner
-identifiers are first-name/handle only (e.g. "Adam", "th3", "unk1"); a value
-containing a space implies a "First Last" leak. NFL player names (full names in
-rosters) are public data and intentionally not checked.
+identifiers are first-name/handle only (e.g. "Adam", "th3", "unk1"), optionally
+followed by a single last initial to tell apart members who share a first name
+(e.g. "Jason T"). Anything longer after a space implies a "First Last" leak.
+NFL player names (full names in rosters) are public data and intentionally not
+checked.
 """
 
 import json
+import re
 from pathlib import Path
 
 import pytest
 
 DOCS_DATA = Path(__file__).resolve().parents[2] / "docs" / "data"
+
+# a single token, optionally followed by one capital initial: "Adam", "Jason T"
+_OWNER_ID = re.compile(r"\S+( [A-Z])?")
 
 
 def _league_history_owners() -> set[str]:
@@ -37,7 +43,14 @@ def _auction_owners() -> set[str]:
 
 @pytest.mark.parametrize("owner", sorted(_league_history_owners() | _auction_owners()))
 def test_owner_identifier_has_no_last_name(owner: str) -> None:
-    assert " " not in owner, (
-        f"Owner identifier {owner!r} contains a space — possible last-name leak "
-        f"into the publicly-served docs/data archives."
+    assert _OWNER_ID.fullmatch(owner), (
+        f"Owner identifier {owner!r} is more than a first name and an initial — "
+        f"possible last-name leak into the publicly-served docs/data archives."
     )
+
+
+@pytest.mark.parametrize(
+    "owner", ["Jason Smith", "Jason Sm", "Jason t", "Jason T.", " Jason", "Jason T "]
+)
+def test_owner_identifier_rejects_last_names(owner: str) -> None:
+    assert not _OWNER_ID.fullmatch(owner)
